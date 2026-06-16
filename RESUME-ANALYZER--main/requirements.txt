@@ -1,6 +1,7 @@
-pdf2image==1.17.0
-pdfplumber==0.11.4
-pytesseract==0.3.13
-python-dotenv==1.0.1
-streamlit==1.32.0
-google.generativeai
+pdf2image>=1.17.0
+pdfplumber>=0.11.4
+pytesseract>=0.3.13
+python-dotenv>=1.0.1
+streamlit>=1.35.0
+google-generativeai>=0.8.0
+Pillow>=11.0.0
