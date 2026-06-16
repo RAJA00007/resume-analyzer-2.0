@@ -1,0 +1,24 @@
+# Environment variables (private keys)
+.env
+RESUME-ANALYZER--main/.env
+
+# Virtual environment
+venv/
+RESUME-ANALYZER--main/venv/
+
+# Python cache files
+__pycache__/
+RESUME-ANALYZER--main/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Temporary/uploaded resume files
+temp_resume.pdf
+uploaded_resume.pdf
+RESUME-ANALYZER--main/temp_resume.pdf
+RESUME-ANALYZER--main/uploaded_resume.pdf
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+RESUME-ANALYZER--main/.ipynb_checkpoints/
